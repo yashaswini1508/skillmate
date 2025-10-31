@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SkillMate</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="font-sans bg-white text-gray-800">
+
+  <!-- NAVBAR -->
+  <nav class="flex justify-between items-center p-4 bg-white shadow-md fixed top-0 left-0 w-full z-10">
+    <div class="flex items-center gap-2">
+      <div class="bg-blue-900 text-yellow-400 font-bold px-2 py-1 rounded">SM</div>
+      <h1 class="text-xl font-semibold text-blue-900">SkillMate</h1>
+    </div>
+    <ul class="hidden md:flex gap-6 text-gray-700 font-medium">
+      <li><a href="#home" class="hover:text-blue-900">Home</a></li>
+      <li><a href="#features" class="hover:text-blue-900">Features</a></li>
+      <li><a href="#how" class="hover:text-blue-900">How It Works</a></li>
+      <li><a href="#login" class="hover:text-blue-900">Login</a></li>
+    </ul>
+    <div class="flex gap-3">
+      <button onclick="showLogin()" class="border border-blue-900 text-blue-900 px-4 py-1 rounded-md">Login</button>
+      <button class="bg-blue-900 text-white px-4 py-1 rounded-md">Sign Up</button>
+    </div>
+  </nav>
+
+  <!-- HERO SECTION -->
+  <section id="home" class="pt-24 text-center bg-gradient-to-br from-blue-900 to-blue-700 text-white pb-20">
+    <h1 class="text-4xl md:text-5xl font-bold">Your Career Growth <span class="text-yellow-400">Starts Here</span></h1>
+    <p class="mt-4 text-lg max-w-2xl mx-auto">
+      Discover skills, find internships, explore career paths, and build your future with SkillMate.
+    </p>
+    <div class="mt-8 flex justify-center gap-4">
+      <button class="bg-yellow-400 text-blue-900 font-semibold px-5 py-2 rounded-md">Get Started Free</button>
+      <button class="bg-white text-blue-900 font-semibold px-5 py-2 rounded-md">Explore Internships</button>
+    </div>
+    <div class="mt-12 flex flex-wrap justify-center gap-12 font-semibold">
+      <div><h2 class="text-3xl">10,000+</h2><p>Users</p></div>
+      <div><h2 class="text-3xl">500+</h2><p>Internships</p></div>
+      <div><h2 class="text-3xl">50+</h2><p>Career Paths</p></div>
+    </div>
+  </section>
+
+  <!-- FEATURES -->
+  <section id="features" class="bg-gray-50 py-16 text-center">
+    <h2 class="text-3xl font-bold text-blue-900">Everything You Need to Succeed</h2>
+    <p class="text-gray-600 mt-2 mb-10">Comprehensive tools and resources for your career journey</p>
+    <div class="flex flex-wrap justify-center gap-6">
+      <div class="bg-white w-72 p-6 rounded-xl shadow hover:shadow-lg transition">
+        <div class="text-4xl text-yellow-500">✨</div>
+        <h3 class="mt-4 text-lg font-semibold text-blue-900">AI Skill Suggestions</h3>
+        <p class="mt-2 text-gray-600">Get personalized skill recommendations based on your interests and career goals.</p>
+      </div>
+      <div class="bg-white w-72 p-6 rounded-xl shadow hover:shadow-lg transition">
+        <div class="text-4xl text-yellow-500">💼</div>
+        <h3 class="mt-4 text-lg font-semibold text-blue-900">Internship Opportunities</h3>
+        <p class="mt-2 text-gray-600">Discover and apply to internships that match your skills and aspirations.</p>
+      </div>
+      <div class="bg-white w-72 p-6 rounded-xl shadow hover:shadow-lg transition">
+        <div class="text-4xl text-yellow-500">🗺️</div>
+        <h3 class="mt-4 text-lg font-semibold text-blue-900">Career Roadmaps</h3>
+        <p class="mt-2 text-gray-600">Follow step-by-step guides to achieve your dream career path.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- HOW IT WORKS -->
+  <section id="how" class="text-center py-16">
+    <h2 class="text-3xl font-bold text-blue-900">How It Works</h2>
+    <p class="text-gray-600 mt-2 mb-12">Simple steps to accelerate your career</p>
+    <div class="flex flex-wrap justify-center gap-12">
+      <div>
+        <div class="text-2xl font-bold text-white bg-blue-900 rounded-full w-12 h-12 flex items-center justify-center mx-auto">1</div>
+        <h3 class="mt-4 text-xl font-semibold text-blue-900">Sign Up</h3>
+        <p class="text-gray-600">Create your free account</p>
+      </div>
+      <div>
+        <div class="text-2xl font-bold text-white bg-blue-900 rounded-full w-12 h-12 flex items-center justify-center mx-auto">2</div>
+        <h3 class="mt-4 text-xl font-semibold text-blue-900">Explore</h3>
+        <p class="text-gray-600">Discover skills and opportunities</p>
+      </div>
+      <div>
+        <div class="text-2xl font-bold text-white bg-blue-900 rounded-full w-12 h-12 flex items-center justify-center mx-auto">3</div>
+        <h3 class="mt-4 text-xl font-semibold text-blue-900">Learn</h3>
+        <p class="text-gray-600">Follow roadmaps and practice</p>
+      </div>
+      <div>
+        <div class="text-2xl font-bold text-white bg-blue-900 rounded-full w-12 h-12 flex items-center justify-center mx-auto">4</div>
+        <h3 class="mt-4 text-xl font-semibold text-blue-900">Succeed</h3>
+        <p class="text-gray-600">Land your dream job</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- LOGIN POPUP -->
+  <div id="login" class="hidden fixed inset-0 bg-black bg-opacity-60 flex justify-center items-center">
+    <div class="bg-white p-10 rounded-xl shadow-lg w-96 text-center relative">
+      <button onclick="hideLogin()" class="absolute top-3 right-4 text-gray-500 hover:text-black text-xl">&times;</button>
+      <h2 class="text-2xl font-bold text-blue-900 mb-2">Welcome Back</h2>
+      <p class="text-gray-500 mb-6">Login to continue your journey</p>
+      <input type="email" placeholder="your@email.com" class="w-full border rounded px-3 py-2 mb-4" />
+      <input type="password" placeholder="Password" class="w-full border rounded px-3 py-2 mb-6" />
+      <button class="bg-blue-900 text-white w-full py-2 rounded-md">Login</button>
+      <p class="text-gray-600 mt-4">
+        Don’t have an account? <span class="text-blue-900 font-semibold cursor-pointer">Sign Up</span>
+      </p>
+    </div>
+  </div>
+
+  <!-- FOOTER -->
+  <footer class="bg-blue-900 text-white text-center py-6 mt-20">
+    <p>&copy; 2025 SkillMate. All rights reserved.</p>
+  </footer>
+
+  <!-- JAVASCRIPT -->
+  <script>
+    function showLogin() {
+      document.getElementById("login").classList.remove("hidden");
+    }
+    function hideLogin() {
+      document.getElementById("login").classList.add("hidden");
+    }
+  </script>
+
+</body>
+</html>
